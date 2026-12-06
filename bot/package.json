@@ -12,7 +12,7 @@
     "@typescript-eslint/parser": "^8.74.0",
     "esbuild": "^0.28.2",
     "eslint": "^10.16.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "typescript": "^6.0.3"
   },
   "engines": {
