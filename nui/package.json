@@ -53,7 +53,7 @@
     "stylelint": "^18.2.0",
     "stylelint-config-standard": "^41.1.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^8.4.4",
     "vitest": "^5.1.2"
   }
