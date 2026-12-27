@@ -2,7 +2,7 @@
   "dependencies": {
     "ascii-table": "0.0.9",
     "discord-api-types": "^0.38.64",
-    "discord.js": "14.28.1",
+    "discord.js": "14.29.0",
     "juration": "0.1.1",
     "pretty-ms": "10.0.0"
   },
