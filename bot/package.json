@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "ascii-table": "0.0.9",
-    "discord-api-types": "^0.38.64",
+    "discord-api-types": "^0.38.65",
     "discord.js": "14.29.0",
     "juration": "0.1.1",
     "pretty-ms": "10.0.0"
@@ -12,7 +12,7 @@
     "@typescript-eslint/parser": "^8.76.0",
     "esbuild": "^0.28.2",
     "eslint": "^10.17.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "typescript": "^6.0.3"
   },
   "engines": {
