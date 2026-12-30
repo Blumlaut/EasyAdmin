@@ -47,7 +47,7 @@ Match this to the field name your image host expects.
 Cap the longer dimension of the captured image. The shorter dimension is scaled proportionally to preserve aspect ratio.
 
 ```
-set ea_screenshotMaxResolution 1280
+setr ea_screenshotMaxResolution 1280
 ```
 
 Default: `1280` (produces 1280×720 from a 1920×1080 screen)
@@ -57,7 +57,7 @@ Default: `1280` (produces 1280×720 from a 1920×1080 screen)
 Control the WebP encoding quality (0.0–1.0).
 
 ```
-set ea_screenshotQuality 0.8
+setr ea_screenshotQuality 0.8
 ```
 
 Default: `0.8`

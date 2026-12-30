@@ -58,7 +58,7 @@ Plugins can tag their own messages, and those tags can be excluded in the same w
 Customize the date/time format used in webhook messages and ban screens. Uses standard Lua date format specifiers.
 
 ```
-set ea_dateFormat "%d/%m/%Y %H:%M:%S"
+setr ea_dateFormat "%d/%m/%Y %H:%M:%S"
 ```
 
 Common format specifiers:

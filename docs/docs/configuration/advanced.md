@@ -11,7 +11,7 @@ Control the verbosity of EasyAdmin's server console output.
 Use higher log levels for troubleshooting. Set to `4` for maximum debug output.
 
 ```
-set ea_logLevel 3
+setr ea_logLevel 3
 ```
 
 ## Player Cache
@@ -45,7 +45,7 @@ Default: `true`
 Hides IP identifiers on the player detail page and the ban detail page.
 
 ```
-set ea_IpPrivacy "true"
+setr ea_IpPrivacy "true"
 ```
 
 Default: `true`
