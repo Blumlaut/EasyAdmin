@@ -1,6 +1,6 @@
 # Admin Notes
 
-Admin notes allow moderators to leave persistent notes on player profiles. Notes are visible in the NUI player detail page and persist across server restarts.
+Admin notes let moderators leave notes on player profiles. Notes appear on the player detail page and stay after a server restart.
 
 ## Permissions
 
@@ -42,5 +42,5 @@ Each note contains:
 ## See Also
 
 - [Action History](../action-history) — Moderation actions recorded for a player
-- [Action History and Admin Notes](../../configuration/action-history) — Convar and permission reference
-- [Discord Bot Commands](../../discord/bot-commands) — `/notes`
+- [Action History and Admin Notes](../configuration/action-history) — Convar and permission reference
+- [Discord Bot Commands](../discord/bot-commands) — `/notes`
