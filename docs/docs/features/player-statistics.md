@@ -1,6 +1,6 @@
 # Player Statistics
 
-Player Statistics shows long-term analytics about your players: how many are online, when your server peaks, and how much time each player spends playing. It is one of two pages under the Statistics menu, alongside [Network Monitor](../network-monitor).
+Player Statistics shows long-term data about your players: how many are online, when your server peaks, and how much time each player spends playing. It is one of two pages under the Statistics menu, alongside [Network Monitor](../network-monitor).
 
 ## Time Range
 
@@ -11,7 +11,7 @@ Choose how far back the page looks:
 - 90 days
 - 120 days
 
-The charts, top-player lists and player registry all follow the selected range.
+The activity chart, top-player lists, and player registry follow the selected range. The summary cards at the top cover all tracked data.
 
 ## Summary Cards
 
