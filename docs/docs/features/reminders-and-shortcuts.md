@@ -2,7 +2,7 @@
 
 EasyAdmin has two helpers for staff: reason shortcuts, which turn a short keyword into a full moderation reason, and chat reminders, which repeat a message in chat on a timer.
 
-Both are set up with commands, and both are lost when the server restarts unless you put the commands in `server.cfg`. For the full command and convar reference, see [Shortcuts and Reminders settings](../../configuration/shortcuts).
+Both are set up with commands, and both are lost when the server restarts unless you put the commands in `server.cfg`. For the full command and convar reference, see [Shortcuts and Reminders settings](../configuration/shortcuts).
 
 ## Reason Shortcuts
 
@@ -46,7 +46,7 @@ Quotation marks are optional and are removed from the text. Like shortcuts, remi
 set ea_chatReminderTime 30
 ```
 
-`ea_chatReminderTime` is the number of minutes between reminders. The default is `0`, which disables reminders entirely.
+`ea_chatReminderTime` is the number of minutes between reminders. The default is `0`, which disables reminders entirely. The interval is read when the server starts, so restart EasyAdmin after you change it.
 
 ### Placeholder Variables
 
