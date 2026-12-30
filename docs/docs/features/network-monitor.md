@@ -1,6 +1,6 @@
 # Network Monitor
 
-The Network Monitor shows how well each player is connected to your server. It displays the latest readings recorded by the server alongside a chart of how connection quality has changed over time. The chart plots average and worst ping, average jitter, and average packet loss.
+The Network Monitor shows how well each player is connected to your server. It shows the latest readings recorded by the server, plus a chart of how connection quality has changed over time. The chart plots average and worst ping, average jitter, and average packet loss.
 
 ## Summary Cards
 
@@ -42,9 +42,9 @@ Click a player row to expand a chart of that player's own history, and click it 
 
 | Status | Ping | Packet Loss |
 |--------|------|-------------|
-| Good | 0-60 ms | 0-1% |
-| Warning | 61-120 ms | 1-5% |
-| Bad | 121+ ms | 5%+ |
+| Good | up to 60 ms | up to 1% |
+| Warning | 61 to 120 ms | over 1% up to 5% |
+| Bad | over 120 ms | over 5% |
 
 ## Time Ranges
 
