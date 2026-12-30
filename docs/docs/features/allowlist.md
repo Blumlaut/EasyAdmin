@@ -30,7 +30,7 @@ Grant it to a single player:
 add_ace identifier.steam:1100001018c7433 easyadmin.player.allowlist allow
 ```
 
-Replace the identifier with your own (see [Adding an Admin](../../install#adding-an-admin) for how to find it).
+Replace the identifier with your own (see [Adding an Admin](../install#adding-an-admin) for how to find it).
 
 Or add them to a group that has the permission:
 
