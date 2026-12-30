@@ -100,6 +100,6 @@ An entry with no identifiers or a resolvable player cannot be matched to any pla
 ## See Also
 
 - [Admin Notes](../admin-notes) — Persistent notes on player profiles
-- [Action History and Admin Notes](../configuration/action-history) — Convar and permission reference
+- [Action History and Admin Notes](../../configuration/action-history) — Convar and permission reference
 - [Ban List](../ban-list) — Ban management and custom banlist events
-- [Discord Bot Commands](../discord/bot-commands) — `/history` and `/notes`
+- [Discord Bot Commands](../../discord/bot-commands) — `/history` and `/notes`

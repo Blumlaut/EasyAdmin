@@ -77,7 +77,7 @@ Default: `2`
 
 ## See Also
 
-- [Webhooks](webhooks) — Set up Discord notifications
-- [Commands](commands) — Configure report and calladmin commands
-- [Permissions](../permissions) — Set up access control
-- [NUI Settings](nui-settings) — Font size, contrast, sidebar layout
+- [Webhooks](../webhooks) — Set up Discord notifications
+- [Commands](../commands) — Configure report and calladmin commands
+- [Permissions](../../permissions) — Set up access control
+- [NUI Settings](../nui-settings) — Font size, contrast, sidebar layout

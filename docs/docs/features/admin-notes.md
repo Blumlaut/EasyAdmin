@@ -42,5 +42,5 @@ Each note contains:
 ## See Also
 
 - [Action History](../action-history) — Moderation actions recorded for a player
-- [Action History and Admin Notes](../configuration/action-history) — Convar and permission reference
-- [Discord Bot Commands](../discord/bot-commands) — `/notes`
+- [Action History and Admin Notes](../../configuration/action-history) — Convar and permission reference
+- [Discord Bot Commands](../../discord/bot-commands) — `/notes`

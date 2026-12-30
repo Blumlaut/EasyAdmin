@@ -77,7 +77,7 @@ The `ea_defaultKey` setting does not set this key. The key only changes when a p
 
 ## See Also
 
-- [Basic Configuration](configuration/basic) — Webhooks, ban screen, and other options.
-- [Permissions](permissions) — Set up permissions for moderators and admins.
-- [Troubleshooting](troubleshooting) — Common problems and fixes.
-- [Updating](updates/updating) — How to update EasyAdmin.
+- [Basic Configuration](../configuration/basic) — Webhooks, ban screen, and other options.
+- [Permissions](../permissions) — Set up permissions for moderators and admins.
+- [Troubleshooting](../troubleshooting) — Common problems and fixes.
+- [Updating](../updates/updating) — How to update EasyAdmin.

@@ -47,4 +47,4 @@ Available log types:
 
 ## Webhook Fallback
 
-Leave `ea_botLogChannel` empty, and EasyAdmin uses webhook notifications instead. See [Webhooks](../configuration/webhooks).
+Leave `ea_botLogChannel` empty, and EasyAdmin uses webhook notifications instead. See [Webhooks](../../configuration/webhooks).

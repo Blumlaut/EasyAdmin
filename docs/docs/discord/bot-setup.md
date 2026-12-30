@@ -57,9 +57,9 @@ Upgrading from EasyAdmin 7.x? If your `server.cfg` sets `ea_botGuild`, you can k
 
 ## See Also
 
-- [Bot Commands](bot-commands) — List of all bot commands
-- [Logging](logging) — Configure the bot log channel
-- [Chat Bridge](chat-bridge) — Sync chat between Discord and FiveM
-- [Server Status](server-status) — Live server status display
-- [Discord ACE Permissions](discord-ace) — Map Discord roles to FiveM permissions
-- [Webhooks](../configuration/webhooks) — Set up moderation notifications
+- [Bot Commands](../bot-commands) — List of all bot commands
+- [Logging](../logging) — Configure the bot log channel
+- [Chat Bridge](../chat-bridge) — Sync chat between Discord and FiveM
+- [Server Status](../server-status) — Live server status display
+- [Discord ACE Permissions](../discord-ace) — Map Discord roles to FiveM permissions
+- [Webhooks](../../configuration/webhooks) — Set up moderation notifications

@@ -34,7 +34,7 @@ Or with a custom domain:
 set ea_screenshoturl "https://img.example.com/upload"
 ```
 
-The field name for the data URI defaults to `files[]`. Change it with `ea_screenshotfield` if your host uses a different name. See [Webhooks](webhooks) for the full screenshot settings.
+The field name for the data URI defaults to `files[]`. Change it with `ea_screenshotfield` if your host uses a different name. See [Webhooks](../webhooks) for the full screenshot settings.
 
 ## Other Hosts
 

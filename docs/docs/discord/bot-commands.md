@@ -1,6 +1,6 @@
 # Bot Commands
 
-The Discord bot provides slash commands for server management. Every command needs its own permission, `easyadmin.bot.<command>`. Granting `easyadmin.bot` covers all of them. See [Bot Permissions](../permissions/bot-permissions) for how to grant them.
+The Discord bot provides slash commands for server management. Every command needs its own permission, `easyadmin.bot.<command>`. Granting `easyadmin.bot` covers all of them. See [Bot Permissions](../../permissions/bot-permissions) for how to grant them.
 
 The owner of the Discord server the bot runs on has every permission automatically.
 

@@ -101,7 +101,7 @@ Screenshot capture is built into EasyAdmin — no external resources required.
 
 ### Report Webhook
 
-New reports are also posted to the report webhook. Set `ea_reportNotification`, or leave it unset to use `ea_moderationNotification`. See [Webhooks](../configuration/webhooks).
+New reports are also posted to the report webhook. Set `ea_reportNotification`, or leave it unset to use `ea_moderationNotification`. See [Webhooks](../../configuration/webhooks).
 
 ## Report Lifecycle
 

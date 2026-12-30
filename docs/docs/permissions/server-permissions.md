@@ -46,7 +46,7 @@ Use cleanup with care on a busy server.
 | `easyadmin.server.chat` | Use the admin-only chat channel |
 | `easyadmin.server.mute.global` | Turn Emergency Mode (server-wide chat mute) on or off, and keep chatting while it is active |
 
-The admin chat channel comes from the `chat` resource. It only works when that resource is running and `ea_enableChat` is `true`. The default is `true`. See [Chat Bridge](../discord/chat-bridge).
+The admin chat channel comes from the `chat` resource. It only works when that resource is running and `ea_enableChat` is `true`. The default is `true`. See [Chat Bridge](../../discord/chat-bridge).
 
 ## Shortcuts and Reminders
 

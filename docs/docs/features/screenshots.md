@@ -28,7 +28,7 @@ EasyAdmin sends a JSON POST request to this URL. The request body contains a sin
 
 Leave it as `none` to skip uploading. The admin still gets the screenshot in the viewer, but no link is created: chat stays silent and webhook messages record `(local)` instead of an image URL.
 
-**Need an image host?** See the [Image Hosting](../configuration/image-hosting) guide for a ready-to-deploy solution.
+**Need an image host?** See the [Image Hosting](../../configuration/image-hosting) guide for a ready-to-deploy solution.
 
 ### Upload Field Name
 

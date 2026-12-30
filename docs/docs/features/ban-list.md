@@ -149,7 +149,7 @@ end)
 
 ## See Also
 
-- [Backups](../configuration/backups) — Back up and restore the ban list
-- [Basic Configuration](../configuration/basic) — Ban screen text and appearance
+- [Backups](../../configuration/backups) — Back up and restore the ban list
+- [Basic Configuration](../../configuration/basic) — Ban screen text and appearance
 - [Reports](../reports) — Automatic bans from player reports
 - [Action History](../action-history) — Review previous moderation actions

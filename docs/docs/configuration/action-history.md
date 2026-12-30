@@ -4,7 +4,7 @@ EasyAdmin keeps two kinds of player records: an action history of moderation act
 
 ## Action History
 
-Action history records selected moderation actions against a player. It can be viewed on the player detail page and through the Discord bot `/history` command. See [Action History](../features/action-history) for what is recorded and how entries are matched to players.
+Action history records selected moderation actions against a player. It can be viewed on the player detail page and through the Discord bot `/history` command. See [Action History](../../features/action-history) for what is recorded and how entries are matched to players.
 
 | Convar | Default | Description |
 |--------|---------|-------------|

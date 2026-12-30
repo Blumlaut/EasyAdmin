@@ -72,5 +72,5 @@ Ensure your server has read and write permissions for this folder. If EasyAdmin 
 
 ## See Also
 
-- [Ban List](../features/ban-list) — Managing bans and custom banlist events
-- [Convar Reference](../reference/convar-reference) — All EasyAdmin convars
+- [Ban List](../../features/ban-list) — Managing bans and custom banlist events
+- [Convar Reference](../../reference/convar-reference) — All EasyAdmin convars
