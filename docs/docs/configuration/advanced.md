@@ -11,7 +11,7 @@ Control the verbosity of EasyAdmin's server console output.
 Use higher log levels for troubleshooting. Set to `4` for maximum debug output.
 
 ```
-setr ea_logLevel 3
+set ea_logLevel 3
 ```
 
 ## Player Cache
@@ -42,7 +42,7 @@ Default: `true`
 
 ### IP Privacy
 
-Hides IP addresses in the EasyAdmin NUI player list and detail views.
+Hides IP identifiers on the player detail page and the ban detail page.
 
 ```
 set ea_IpPrivacy "true"
@@ -68,7 +68,7 @@ Each action has its own convar. They are not part of EasyAdmin's convar options,
 
 ## Dangerous Dev Mode
 
-Enables developer-only features that should never be used on a production server. This includes allowing admins to ban themselves.
+Enables developer-only features that should never be used on a production server. With it on, admins can act on themselves and on immune players.
 
 ```
 set ea_dangerousDevMode "false"
@@ -80,10 +80,10 @@ Default: `false`
 
 ## Profiler Endpoint Override
 
-Override the profiler address used by the Profiler page. Format: `host:port`.
+Set the profiler address used by the Profiler page, in `host:port` format. EasyAdmin only uses this if it cannot work the address out on its own and has no cached address from an earlier run.
 
 ```
 set ea_profilerEndpoint "127.0.0.1:30120"
 ```
 
-EasyAdmin tries to work out the address on its own, and remembers the last one that worked. Set this convar if the Profiler page cannot reach the server.
+Set this if the Profiler page cannot reach the server.
