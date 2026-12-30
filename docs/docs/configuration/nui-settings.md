@@ -1,6 +1,6 @@
 # NUI Settings
 
-The Settings page inside EasyAdmin's menu remembers your choices and stores them locally on your computer, so they apply to that machine and are still there the next time you open the menu. None of these settings are configured through server convars.
+The Settings page inside EasyAdmin's menu remembers your choices. They are saved for your client, so they are still there the next time you open the menu. None of these settings are configured through server convars.
 
 Open the menu and go to Settings to change any of them.
 
@@ -36,6 +36,17 @@ Choose where the navigation sits. Each option shows a preview of the layout:
 | Top taskbar | Navigation along the top, content opens downward |
 | Bottom taskbar | Navigation along the bottom, content opens upward |
 
+### Folded Appearance
+
+Choose what stays on screen while the game has focus:
+
+| Option | What You See |
+|---|---|
+| Icon rail (default) | A strip of icons, with a dot on anything that needs you |
+| Floating icon | One small icon with a count of unclaimed reports |
+
+Press ALT to bring the menu back.
+
 ### Fold Opacity
 
 Sets how see-through the menu becomes when it is folded into the background.
@@ -47,10 +58,9 @@ Lower values let more of the game show through while the menu is folded in. At 1
 
 ### Window Position and Size
 
-The menu remembers where you moved it and how you resized it.
+The menu remembers where you moved it and how you resized it. On first open it is centered on the screen, at the default size below.
 
 - Default size: 1210 × 750 pixels
-- First open: centered on the screen
 
 ## Data Refresh
 
