@@ -1,6 +1,6 @@
 # Bot Logging
 
-When the Discord bot logging channel is configured, moderation actions are sent to Discord through the bot instead of webhooks. Webhook notifications are disabled while bot logging is active.
+Set a bot log channel, and moderation actions go to Discord through the bot instead of through webhooks. Webhook notifications stop while bot logging is active.
 
 ## Configuring the Logging Channel
 
@@ -11,7 +11,7 @@ When the Discord bot logging channel is configured, moderation actions are sent 
 set ea_botLogChannel "123456789012345678"
 ```
 
-All moderation actions (bans, kicks, warns, mutes, etc.) are sent to this channel as embed messages.
+Moderation actions such as bans, kicks, warnings, and mutes are sent to this channel as embed messages.
 
 ## Log Forwarding
 
@@ -22,9 +22,9 @@ ea_addBotLogForwarding joinleave 123456789012345678
 ea_addBotLogForwarding ban 123456789012345678
 ```
 
-Give the log type first, then the channel ID. Both are required — the command does nothing if either is missing.
+Give the log type first, then the channel ID. Both are required.
 
-Run it from the server console, or in-game with the `easyadmin.server` permission. Forwarding only works while the bot is running and `ea_botLogChannel` is set. Forwarding rules are not saved, so set them again after the bot restarts.
+Run it from the server console, or in game with the `easyadmin.server` permission. Forwarding only works while the bot is running and `ea_botLogChannel` is set. Forwarding rules are not saved, so set them again after a restart.
 
 Available log types:
 
@@ -47,4 +47,4 @@ Available log types:
 
 ## Webhook Fallback
 
-When bot logging is not configured (`ea_botLogChannel` is empty), EasyAdmin falls back to webhook notifications as described in the [Webhooks](../../configuration/webhooks) guide.
+Leave `ea_botLogChannel` empty, and EasyAdmin uses webhook notifications instead. See [Webhooks](../../configuration/webhooks).

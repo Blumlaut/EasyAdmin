@@ -1,6 +1,6 @@
 # Reports
 
-Reports allow players to flag other players for rule violations. They are displayed in the NUI and can trigger automatic moderation actions.
+Players can report other players for rule violations. Reports appear in the NUI, and enough reports can trigger an automatic ban.
 
 ## Report Types
 
@@ -107,8 +107,8 @@ New reports are also posted to the report webhook. Set `ea_reportNotification`, 
 
 1. A player files a report via `/report` or `/calladmin`
 2. The report appears in the NUI Reports page and triggers notifications to online admins
-3. An admin claims the report (prevents duplicate handling)
-4. The admin processes the report (closes it), or closes all similar reports at once
+3. An admin claims the report, which marks it as theirs
+4. The admin processes the report, which closes it, or closes similar reports at once
 5. The report is removed from the list
 
 Reports are not saved between server restarts, and a report is removed automatically when either the reporter or the reported player disconnects.
@@ -136,7 +136,7 @@ Each report entry contains:
 | `reason` | Report reason text |
 | `reportTime` | Unix timestamp of the report |
 | `reportTimeFormatted` | Human-readable time ago string |
-| `claimed` | Whether the report has been claimed |
+| `claimed` | Whether the report has been claimed. Set when an admin claims it |
 | `claimedBy` | Admin ID who claimed the report |
 | `claimedName` | Name of the claiming admin |
 

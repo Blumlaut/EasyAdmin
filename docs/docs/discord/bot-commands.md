@@ -38,7 +38,7 @@ Permission: `easyadmin.bot.kick`
 
 ### /mute
 
-Mute a player in chat.
+Mute a player in chat and voice.
 
 Parameters:
 - `user` — Username or ID (required)
@@ -47,7 +47,7 @@ Permission: `easyadmin.bot.mute`
 
 ### /unmute
 
-Unmute a player in chat.
+Unmute a player in chat and voice.
 
 Parameters:
 - `user` — Username or ID (required)
@@ -173,31 +173,3 @@ Parameters:
 - `user` — Discord user to refresh permissions for (optional)
 
 Permission: none for a self-refresh. Refreshing another user, or using the `user` option at all, needs `easyadmin.bot.refreshperms`.
-
-## Permission Reference
-
-| Permission | Commands |
-|------------|----------|
-| `easyadmin.bot.announce` | `/announce` |
-| `easyadmin.bot.ban` | `/ban` (see below) |
-| `easyadmin.bot.baninfo` | `/baninfo` |
-| `easyadmin.bot.cleanup` | `/cleanup` |
-| `easyadmin.bot.freeze` | `/freeze` |
-| `easyadmin.bot.history` | `/history` |
-| `easyadmin.bot.kick` | `/kick` |
-| `easyadmin.bot.mute` | `/mute` |
-| `easyadmin.bot.notes` | `/notes` |
-| `easyadmin.bot.playerinfo` | `/playerinfo` |
-| `easyadmin.bot.playerlist` | `/playerlist` |
-| `easyadmin.bot.refreshperms` | `/refreshperms` for another user |
-| `easyadmin.bot.screenshot` | `/screenshot` |
-| `easyadmin.bot.slap` | `/slap` |
-| `easyadmin.bot.unban` | `/unban` |
-| `easyadmin.bot.unfreeze` | `/unfreeze` |
-| `easyadmin.bot.unmute` | `/unmute` |
-| `easyadmin.bot.warn` | `/warn` |
-
-Two commands need more than their own bot permission:
-
-- `/ban` also needs `easyadmin.player.ban.temporary` for a timed ban, or `easyadmin.player.ban.permanent` for a permanent ban.
-- `/refreshperms` with no options needs no permission. Using the `user` option, even on yourself, needs `easyadmin.bot.refreshperms`.

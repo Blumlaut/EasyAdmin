@@ -1,6 +1,6 @@
 # Action History and Admin Notes
 
-EasyAdmin keeps two kinds of player records: an automatic action history of moderation actions, and admin notes written by hand. Both are stored as JSON files in the resource's `data/` folder and are shown on the player detail page in the menu.
+EasyAdmin keeps two kinds of player records: an action history of moderation actions, and admin notes written by hand. Both are stored as JSON files in the resource's `data/` folder and are shown on the player detail page.
 
 ## Action History
 
@@ -16,7 +16,7 @@ set ea_enableActionHistory "true"
 set ea_actionHistoryExpiry 120
 ```
 
-EasyAdmin records bans (permanent, temporary and offline), kicks and warnings. Other actions, such as mutes and teleports, are not recorded.
+EasyAdmin records bans (permanent, temporary and offline), kicks and warnings. Other actions, such as mutes and teleports, are not recorded. Plugins can log other actions with the `EasyAdmin:LogAction` event.
 
 Entries are stored in `resources/EasyAdmin/data/actions.json` and survive restarts. Entries older than the expiry are removed automatically.
 
@@ -26,7 +26,7 @@ Setting `ea_enableActionHistory` to `false` only stops new entries from being re
 
 Admin notes are timestamped messages admins can leave on a player's profile. They are visible on the player detail page and through the Discord bot `/notes` command.
 
-Notes are always available; access is controlled by the permissions below.
+Notes are always available. Access is controlled by the permissions below.
 
 | Convar | Default | Description |
 |--------|---------|-------------|

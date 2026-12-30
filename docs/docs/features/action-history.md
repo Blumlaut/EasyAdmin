@@ -1,6 +1,6 @@
 # Action History
 
-Action history records the moderation actions taken against a player, so moderators can see an account's record at a glance.
+Action history records moderation actions taken against a player, so moderators can see a player's record at a glance.
 
 ## Tracking
 

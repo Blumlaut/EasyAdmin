@@ -1,6 +1,6 @@
 # Admin Notes
 
-Admin notes allow moderators to leave persistent notes on player profiles. Notes are visible in the NUI player detail page and persist across server restarts.
+Admin notes let moderators leave notes on player profiles. Notes appear on the player detail page and stay after a server restart.
 
 ## Permissions
 

@@ -4,7 +4,7 @@ EasyAdmin's Discord bot can keep a live status message in a Discord channel. Sta
 
 ## Setup
 
-1. Create a dedicated channel for the status display. The bot keeps a single status message in this channel and removes other messages posted there, so don't pick a channel you need for anything else.
+1. Create a dedicated channel for the status display. The bot keeps one status message there and deletes messages that people post in it, so do not use this channel for anything else.
 2. Make sure the bot can view the channel, send messages, embed links, read message history and manage messages. The recommended bot invite already covers this.
 3. Copy the channel ID: enable **Developer Mode** in Discord's settings, then right-click the channel and choose **Copy Channel ID**.
 4. Add it to your `server.cfg`:
@@ -30,4 +30,4 @@ If your server is hosted through Cfx.re, so that its base URL is a cfx.re addres
 
 ## Updating
 
-The bot posts the message about 10 seconds after starting and refreshes it every 3 minutes. Anything posted in the status channel is deleted and triggers an immediate refresh, so you can force an update by sending a message there — the message is then marked as a manual update.
+The bot posts the message about 10 seconds after starting, then refreshes it every 3 minutes. A message posted in the status channel is deleted and triggers a refresh right away, so you can force an update by sending a message there. The refreshed message is marked as a manual update.

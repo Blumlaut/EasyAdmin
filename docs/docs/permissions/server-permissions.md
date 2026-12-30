@@ -1,19 +1,19 @@
 # Server Permissions
 
-These permissions control server-level management actions.
+These permissions control server-level actions.
 
 ## How to Grant
 
-Add the permission to a group in your `server.cfg`:
+Add a permission to a group in your `server.cfg`:
 
 ```cfg
 add_ace group.admin easyadmin.server.announce allow
 ```
 
-Or grant a whole category at once:
+Leaving off the last part grants a whole category at once:
 
 ```cfg
-# Grants all server.* permissions
+# Grants all easyadmin.server.* permissions
 add_ace group.admin easyadmin.server allow
 ```
 
@@ -25,9 +25,9 @@ add_ace group.admin easyadmin.server allow
 | `easyadmin.server.cleanup.props` | Remove props (objects) |
 | `easyadmin.server.cleanup.peds` | Remove NPCs (peds) |
 
-Cleanup removes the matching entities from the world, either server-wide or within a radius around you. Players themselves are never removed. EasyAdmin already requires OneSync, which cleanup relies on.
+Cleanup removes the matching entities server-wide, or within a radius around you. Players themselves are never removed. Cleanup relies on OneSync, which EasyAdmin already requires.
 
-Use with caution on populated servers.
+Use cleanup with care on a busy server.
 
 ## Resource Management
 
@@ -46,7 +46,7 @@ Use with caution on populated servers.
 | `easyadmin.server.chat` | Use the admin-only chat channel |
 | `easyadmin.server.mute.global` | Turn Emergency Mode (server-wide chat mute) on or off, and keep chatting while it is active |
 
-The admin chat channel comes from the `chat` resource. It only works when that resource is running and `ea_enableChat` is `true` (the default). See [Chat Bridge](../../discord/chat-bridge).
+The admin chat channel comes from the `chat` resource. It only works when that resource is running and `ea_enableChat` is `true`. The default is `true`. See [Chat Bridge](../../discord/chat-bridge).
 
 ## Shortcuts and Reminders
 
@@ -67,17 +67,7 @@ The admin chat channel comes from the `chat` resource. It only works when that r
 
 | Permission | What It Does |
 |------------|-------------|
-| `easyadmin.immune` | Other admins cannot kick, ban, warn, mute, freeze, slap, teleport, watch your screen or move you to another bucket |
+| `easyadmin.immune` | Other admins cannot kick, ban, warn, mute, freeze, slap, teleport, watch your screen, or move you to another bucket |
 | `easyadmin.anon` | Show your actions as "Anonymous Admin" instead of your name |
 
-Immunity is not absolute: while `ea_dangerousDevMode` is enabled, admins can act on immune players. That setting is for development only — never turn it on for a live server.
-
-## New in 8.0
-
-These permissions did not exist in 7.x, so ACE entries copied from an older setup will not include them:
-
-- `easyadmin.server.statistics.view`
-- `easyadmin.server.map.view`
-- `easyadmin.server.resources.monitor`
-- `easyadmin.server.network.monitor`
-- `easyadmin.server.mute.global`
+Immunity is not absolute. While `ea_dangerousDevMode` is enabled, admins can act on immune players. That setting is for development only. Never turn it on for a live server.

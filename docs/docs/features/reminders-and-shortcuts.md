@@ -46,7 +46,7 @@ Quotation marks are optional and are removed from the text. Like shortcuts, remi
 set ea_chatReminderTime 30
 ```
 
-`ea_chatReminderTime` is the number of minutes between reminders. The default is `0`, which disables reminders entirely.
+`ea_chatReminderTime` is the number of minutes between reminders. The default is `0`, which disables reminders entirely. The interval is read when the server starts, so restart EasyAdmin after you change it.
 
 ### Placeholder Variables
 

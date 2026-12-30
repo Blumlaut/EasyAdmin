@@ -1,6 +1,6 @@
 # Ban List
 
-The ban list is what keeps banned players out of your server. Every ban stores the player's identifiers, the reason for the ban, who issued it, and when it expires.
+The ban list keeps banned players out of your server. Every ban stores the player's identifiers, the reason, who issued it, and when it expires.
 
 ## Storage
 
@@ -136,7 +136,7 @@ When enabled, EasyAdmin sends these events:
 
 | Event | When it fires |
 |-------|---------------|
-| `ea_data:updateBan` | A ban is edited, or a banned player reconnects with an identifier that gets added to their ban |
+| `ea_data:updateBan` | A banned player reconnects with an identifier that gets added to their ban |
 | `ea_data:addBan` | For each ban restored when a backup is loaded |
 
 Both events pass the ban entry with the fields listed in [Ban Structure](#ban-structure). No event is sent when a ban is removed.

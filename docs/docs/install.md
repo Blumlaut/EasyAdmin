@@ -2,92 +2,82 @@
 
 ## Requirements
 
-- FiveM or RedM server build 12913 or higher
-- OneSync enabled (`set onesync on` in your `server.cfg`)
+- A FiveM or RedM server on build 12913 or higher.
+- OneSync turned on. Add `set onesync on` to your `server.cfg`.
 
-## Installation
+## Install
 
 1. Download the latest release from [GitHub](https://github.com/Blumlaut/EasyAdmin/releases/latest).
-2. Extract the folder into your server's `resources` directory.
-3. Rename the extracted folder to `EasyAdmin`.
+2. Unpack the download into your server's `resources` folder.
+3. Rename the unpacked folder to `EasyAdmin`.
 
-The release download is ready to run. If you install from the source code instead, install Node.js and build the frontend and bot once before starting your server:
+The release is ready to run. If you use the source code instead, you must build it once before you start the server:
 
 ```
 npm run install:all
 npm run build
 ```
 
-EasyAdmin will not start if these builds are missing.
+Without the build, the menu and the Discord bot will not work. The console will show an error that says the build files are missing.
 
-## Starting EasyAdmin
+## Start EasyAdmin
 
-Add the following line to your `server.cfg`:
+Add this line to your `server.cfg`:
 
 ```
 ensure EasyAdmin
 ```
 
-Then add the required ACE permissions:
+Add these two permission lines too:
 
 ```
 add_ace group.admin easyadmin allow
 add_ace resource.EasyAdmin command allow
 ```
 
-The first line grants all EasyAdmin permissions to the `group.admin` group. The second line allows the resource to execute commands.
+The first line gives the `group.admin` group all EasyAdmin permissions. The second line lets the resource run commands.
 
-### Filesystem Permission (GTA V Enhanced)
-
-On GTA V Enhanced, the server may block EasyAdmin from saving its own data files. If the console reports that EasyAdmin could not save a file, add the following line to your `server.cfg`:
+On GTA V Enhanced, the server may block EasyAdmin from saving its own files. If the console says EasyAdmin could not save a file, add this line:
 
 ```
 add_filesystem_permission EasyAdmin write EasyAdmin
 ```
 
-This grants the resource permission to write its own data files.
+Restart the server after you add these lines.
 
-Restart your server after adding these lines.
+## Add an Admin
 
-## Adding an Admin
-
-After starting the server, connect and find your identifier by running this in the server console:
+Connect to the server first. Then run this in the server console to see your identifiers:
 
 ```
 ea_printIdentifiers 1
 ```
 
-Replace `1` with your player ID. This prints all identifiers for the specified player as a list, for example:
+Replace `1` with your player ID. The console prints your identifiers as a list, for example:
 
 ```
 ["steam:1100001018c7433","license:ABCD1234EFGH5678","discord:123456789012345678","live:9f2c8a1b..."]
 ```
 
-Add one of these values to the `group.admin` group in your `server.cfg`, with an `identifier.` prefix:
+Pick one and add it to the `group.admin` group in your `server.cfg`, with an `identifier.` prefix:
 
 ```
 add_principal identifier.steam:1100001018c7433 group.admin
 ```
 
-Replace `steam` with your preferred identifier type (`discord`, `license`, `xbl`, etc.) and use your actual identifier value.
+Change `steam` to the type you picked, for example `discord`, `license`, or `xbl`. Use your own identifier value.
 
-## Opening the Menu
+## Open the Menu
 
-### FiveM
+Type `/easyadmin` or `/ea` in the chat. This works on FiveM and RedM.
 
-The menu key is configured through the FiveM settings UI. In game, open the FiveM settings, go to Key Bindings, find "Open EasyAdmin", and assign a key.
+You can also bind a key. Open the game settings, go to Key Bindings, and find "Open EasyAdmin". Assign a key there. The key starts unbound.
 
-Alternatively, type `/easyadmin` or `/ea` in the chat to open the menu.
-
-### RedM
-
-RedM has no menu key. Open the menu by typing `/easyadmin` or `/ea` in the chat.
-
-The `ea_defaultKey` setting has no effect in EasyAdmin 8.
+The `ea_defaultKey` setting does not set this key. The key only changes when a player assigns it in Key Bindings.
 
 ## See Also
 
-- [Configuration](../configuration/basic) — Set up webhooks, Discord bot, and other options
-- [Permissions](../permissions) — Set up granular permissions for moderators and admins
-- [Troubleshooting](../troubleshooting) — Common issues and solutions
-- [Updating](../updates/updating) — How to update EasyAdmin
+- [Basic Configuration](../configuration/basic) — Webhooks, ban screen, and other options.
+- [Permissions](../permissions) — Set up permissions for moderators and admins.
+- [Troubleshooting](../troubleshooting) — Common problems and fixes.
+- [Updating](../updates/updating) — How to update EasyAdmin.

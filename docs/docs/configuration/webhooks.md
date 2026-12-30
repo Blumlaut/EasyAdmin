@@ -2,7 +2,7 @@
 
 EasyAdmin can send Discord notifications for moderation actions through webhooks. It also supports uploading screenshots to an external image host.
 
-> **Note:** If the Discord bot logging channel (`ea_botLogChannel`) is set, logs are sent through the bot and webhook notifications are ignored. Leave it empty to keep using webhooks.
+If the Discord bot log channel (`ea_botLogChannel`) is set, logs go through the bot and webhook notifications are ignored. Leave it empty to keep using webhooks.
 
 ## Webhook Channels
 
@@ -74,7 +74,7 @@ The default format shows the date and time separated by whitespace. Whitespace i
 
 ## Screenshot Upload
 
-When an admin takes a screenshot of a player, EasyAdmin can upload it to an image host and share the resulting link in webhook messages and chat. Without an upload destination, the screenshot is only shown to the admin who took it.
+When an admin takes a screenshot of a player, EasyAdmin can upload it to an image host and share the link in webhook messages and chat. Without an upload destination, the screenshot is still shown to the admin, and the webhook message says the link is local.
 
 | Convar | Default | Description |
 |--------|---------|-------------|
@@ -85,8 +85,8 @@ When an admin takes a screenshot of a player, EasyAdmin can upload it to an imag
 | `ea_enableReportScreenshots` | `true` | Automatically take a screenshot when a player is reported |
 
 ```
-setr ea_screenshoturl "https://img.example.com/upload"
-setr ea_screenshotfield "files[]"
+set ea_screenshoturl "https://img.example.com/upload"
+set ea_screenshotfield "files[]"
 ```
 
 The upload is a JSON POST with a single field holding the screenshot, for example:
@@ -95,7 +95,7 @@ The upload is a JSON POST with a single field holding the screenshot, for exampl
 { "files[]": "data:image/webp;base64,..." }
 ```
 
-The upload service must reply with the image URL as JSON:
+The upload service should reply with the image URL as JSON:
 
 ```json
 { "url": "https://img.example.com/abc123.webp" }

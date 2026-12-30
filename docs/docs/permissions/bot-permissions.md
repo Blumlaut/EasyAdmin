@@ -1,14 +1,14 @@
 # Bot Permissions
 
-Bot permissions control which Discord users can run EasyAdmin's bot commands. They use the same ACE system as in-game permissions — grant them with `add_ace` in your `server.cfg`.
+Bot permissions control which Discord users can run EasyAdmin bot commands. They use the same ACE system as in-game permissions. Grant them with `add_ace` in your `server.cfg`.
 
 ## How It Works
 
-When a member joins your Discord server, or when their roles change, EasyAdmin syncs their Discord roles to FiveM. Every role the member has becomes usable as a `role:<role id>` principal, so permissions you grant to a role apply to everyone who holds it.
+The bot syncs a Discord member's roles to FiveM. Each role becomes a `role:<role id>` principal, so a permission granted to a role applies to everyone who holds it.
 
-Because roles are synced rather than read live, a newly granted permission can take a moment to apply. Ask the member to run `/refreshperms` in Discord, then try again.
+The sync runs when a member's roles change, when a command first fails a permission check (the bot syncs and retries), and when someone runs `/refreshperms`. If a permission still does not work, ask the member to run `/refreshperms` in Discord and try again.
 
-Discord users are matched by their Discord ID, so always use the `identifier.discord:` form.
+Discord users are matched by Discord ID. Always use the `identifier.discord:` form.
 
 ## How to Grant
 
@@ -30,11 +30,11 @@ Grant all bot commands to a group:
 add_ace group.admin easyadmin.bot allow
 ```
 
-These permissions are checked by the Discord bot only.
+The bot checks these permissions only. They do not give in-game permissions.
 
 ## Bot Commands
 
-Every bot command needs its own permission, `easyadmin.bot.<command>`. Granting `easyadmin.bot` grants all of them.
+Each command needs its own permission, `easyadmin.bot.<command>`. Granting `easyadmin.bot` grants all of them.
 
 | Permission | Command |
 |------------|---------|
@@ -60,8 +60,8 @@ Every bot command needs its own permission, `easyadmin.bot.<command>`. Granting 
 Two commands have extra rules:
 
 - `/ban` also needs `easyadmin.player.ban.temporary` for a timed ban, or `easyadmin.player.ban.permanent` for a permanent ban.
-- `/refreshperms` with no options needs no permission — any member can refresh their own roles. Using the optional user option, even on yourself, needs `easyadmin.bot.refreshperms`.
+- `/refreshperms` with no user needs no permission. Anyone can refresh their own roles. Naming a user, even yourself, needs `easyadmin.bot.refreshperms`.
 
 ## Server Owner
 
-The owner of the Discord server the bot runs on gets every bot permission automatically. You never need to grant them anything.
+The owner of the Discord server the bot runs on gets every bot permission automatically. You do not need to grant them anything.

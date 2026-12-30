@@ -18,7 +18,7 @@ set ea_backupFrequency 24
 set ea_maxBackupCount 30
 ```
 
-EasyAdmin checks the timer every few minutes and takes the backup as soon as it is due. Automatic backups run on the server, whether or not an admin is online.
+EasyAdmin checks the timer every 2 minutes and takes a backup when one is due. Automatic backups run on the server, whether or not an admin is online.
 
 Backup files are named with the format `banlist_HH_MM_DD_MM_YYYY.json` (hour, minute, day, month, year), e.g. `banlist_14_30_15_06_2025.json`.
 
@@ -57,7 +57,7 @@ Default: `false`
 
 Restoring a backup then fires an `ea_data:addBan` event for every ban in the backup, so your other resources can sync with the restored list. Editing an existing ban normally fires `ea_data:updateBan`; restoring a backup does not.
 
-`ea_custombanlist` is not listed in the txAdmin convar editor, so add it to `server.cfg` yourself. Once set, you can also change it in-game from the Server Settings page.
+You can also change it in game from the Server Settings page.
 
 ## Backup Storage
 
