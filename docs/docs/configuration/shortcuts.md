@@ -20,7 +20,7 @@ Format: `ea_addShortcut [keyword] [full text]`
 
 Requires the `easyadmin.server.shortcut.add` permission. The server console can always run the command.
 
-Shortcuts are not saved. They are lost when the server restarts, so add them again after a restart or list them in `server.cfg` after EasyAdmin starts. Admins who are online see new shortcuts straight away, and admins who join later get the current list.
+Shortcuts are not saved. They are lost when the server restarts, so add them again after a restart, or list the commands in `server.cfg` after the `ensure EasyAdmin` line. Online admins see new shortcuts straight away, and admins who join later get the current list.
 
 ## Chat Reminders
 
@@ -29,6 +29,8 @@ Chat reminders are periodic messages sent to all players' chat. A random reminde
 | Convar | Default | Description |
 |--------|---------|-------------|
 | `ea_chatReminderTime` | `0` | Interval in minutes between reminders. Set to `0` to disable |
+
+The reminder interval is read when the server starts, so restart EasyAdmin after you change `ea_chatReminderTime`.
 
 Add reminders using the `ea_addReminder` command:
 
@@ -40,7 +42,7 @@ ea_addReminder "Our banlist has @bancount entries"
 
 Requires the `easyadmin.server.reminder.add` permission. The server console can always run the command.
 
-Reminders are not saved. Add them again after a restart, or list them in `server.cfg` after EasyAdmin starts.
+Reminders are not saved. Add them again after a restart, or list the commands in `server.cfg` after the `ensure EasyAdmin` line.
 
 ### Placeholders
 
@@ -57,7 +59,7 @@ Reminders are sent as chat messages from "EasyAdmin".
 
 ## Allowlist
 
-The allowlist restricts server access to players with the `easyadmin.player.allowlist` permission only.
+The allowlist restricts server access to players with the `easyadmin.player.allowlist` permission.
 
 ```
 set ea_enableAllowlist "true"
