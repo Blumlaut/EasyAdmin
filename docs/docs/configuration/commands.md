@@ -1,10 +1,12 @@
 # In-Game Commands and Warnings
 
-Configure the `/calladmin` and `/report` commands, and set up automatic actions when a player reaches the maximum warning count.
+Configure the `/calladmin` and `/report` commands, and set up what happens when a player reaches the maximum warning count.
+
+The commands are registered when the server starts. Restart EasyAdmin after you change the enable or name settings.
 
 ## Calladmin Command
 
-Players use this command to request admin assistance. They must give a reason.
+Players use this command to ask an admin for help. They must give a reason.
 
 | Convar | Default | Description |
 |--------|---------|-------------|
@@ -26,11 +28,11 @@ Usage by players:
 /calladmin [reason]
 ```
 
-Online admins receive a notification with the player's name, reason, and a report ID. Notifications go to the report webhook (`ea_reportNotification`), or to the moderation webhook (`ea_moderationNotification`) if no report webhook is set.
+Online admins get a notification with the player's name, reason, and a report ID. The notification also goes to the report webhook (`ea_reportNotification`), or to the moderation webhook (`ea_moderationNotification`) if no report webhook is set.
 
 ## Report Command
 
-Players use this command to report other players. Once enough players have reported the same player, that player is automatically banned.
+Players use this command to report other players. Once enough players have reported the same player, that player is banned automatically.
 
 | Convar | Default | Description |
 |--------|---------|-------------|
@@ -59,7 +61,7 @@ Each player can report the same target only once.
 
 ### Report Modifier
 
-Busy servers usually need more reports before an auto-ban, which makes mass-report abuse harder.
+On a busy server, you usually want more reports before an auto-ban. That makes mass-report abuse harder.
 
 | Convar | Default | Description |
 |--------|---------|-------------|
@@ -77,7 +79,7 @@ set ea_MinReportModifierEnabled "false"
 
 ## Warning System
 
-Track warnings per player and trigger automatic actions when the limit is reached.
+Track warnings per player and run an automatic action when the limit is reached.
 
 | Convar | Default | Description |
 |--------|---------|-------------|
@@ -95,4 +97,4 @@ set ea_warningBanTime 2592000
 
 When a player is warned, they receive an in-game warning message showing the reason, current warning count, and maximum. When the limit is reached, the configured action (kick or ban) is executed automatically.
 
-Warnings are kept in memory only. They are not saved to the banlist, and restarting the server clears them.
+Warnings are kept in memory only. They are not saved, and restarting the server clears them.
