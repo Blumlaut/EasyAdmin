@@ -1,16 +1,16 @@
 # Discord ACE Permissions
 
-EasyAdmin supports mapping Discord roles to FiveM ACE permission groups. This allows Discord roles to grant server permissions automatically.
+You can map Discord roles to FiveM ACE permissions. A Discord role then grants server permissions to everyone who has that role.
 
 ## How It Works
 
-When a player connects to the server, EasyAdmin reads their Discord roles and applies the matching ACE permissions. Permissions sync:
+When a player connects, the bot reads their Discord roles and adds them as `role:` principals on the server. The sync runs:
 
-- When a player connects to the server (before they spawn)
-- When a member runs `/refreshperms` in Discord
-- When a member's Discord roles change
+- When a player connects, before they spawn.
+- When a member runs `/refreshperms` in Discord.
+- When a member's Discord roles change.
 
-This needs the Discord bot to be set up (`ea_botToken`) and present in the same Discord server as the member. See [Bot Setup](../bot-setup).
+This needs the Discord bot set up with `ea_botToken`, and the bot must be in a Discord server that shares members with your server. See [Bot Setup](../bot-setup).
 
 ## Granting Permissions
 
@@ -38,7 +38,7 @@ To make a Discord role inherit from an existing FiveM group:
 add_principal role:604749064436711444 group.admin
 ```
 
-This makes the Discord role behave as if the player is a member of `group.admin`, inheriting all permissions assigned to that group.
+Everyone with the Discord role then gets all permissions assigned to `group.admin`.
 
 ## Migrating from Other ACE Resources
 
