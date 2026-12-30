@@ -95,7 +95,7 @@ convar_category 'EasyAdmin' {
         { "Banlist Backup Time (hours)", "$ea_backupFrequency", "CV_INT", "72" },
         { "Maximum Backup Count", "$ea_maxBackupCount", "CV_INT", "10" },
         { "Chat Reminder Time (minutes, disabled if 0)", "$ea_chatReminderTime", "CV_INT", "0" },
-        { "Time before Cached Player Expires", "$ea_playerCacheExpiryTime", "CV_INT", "900" },
+        { "Time before Cached Player Expires", "$ea_playerCacheExpiryTime", "CV_INT", "1800" },
         { "Set Debug Level", "$ea_logLevel", "CV_INT", "1" },
         { "Use Tokens as Identifiers", "$ea_useTokenIdentifiers", "CV_BOOL", "true" },
         { "Enable Ascii Art on Start", "$ea_enableSplash", "CV_BOOL", "true" },
